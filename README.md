@@ -30,9 +30,17 @@ Releases marked *Pre-release* or *test build* are for testing; you don't need th
 ### Installing on a Mac
 
 1. Open the `.dmg` and drag **Classical Japanese Workbench** into **Applications**.
-2. The first time, macOS may refuse to open it because it doesn't come from the App Store. Open
-   **System Settings → Privacy & Security**, scroll down, and click **Open Anyway** next to the message
-   about Classical Japanese Workbench.
+2. The app isn't from the App Store, so macOS blocks it the first time. To allow it, open **Terminal**
+   (Applications → Utilities → Terminal), paste this line and press Return:
+
+   ```
+   xattr -dr com.apple.quarantine "/Applications/Classical Japanese Workbench.app"
+   ```
+
+   This removes the "downloaded from the internet" flag from the app and its OCR components. (Using
+   System Settings → Privacy & Security → Open Anyway instead may open the app but leave the OCR tools
+   blocked.)
+3. Open the app from Applications.
 
 ## What it does
 
@@ -125,6 +133,28 @@ On a Mac, use ⌘ for Ctrl and ⌥ for Alt.
 - It asks before installing: **Update and Restart**, **Later** or **Skip This Version**.
 - Every update is digitally signed, and the app refuses any download that doesn't match the signature.
 
+## How to cite
+
+If the app helped your research, please cite it, for example:
+
+> Classical Japanese Workbench (version X.Y.Z) [Computer software]. 2026.
+> https://github.com/xxbroger/classical-japanese-workbench-releases
+
+You'll find the version in Help → About (Mac: in the app menu).
+
+## Licence and credits
+
+© 2026 the author of Classical Japanese Workbench. All rights reserved.
+
+- **Free to download and use**, on as many computers as you like, for research, teaching and publication.
+- **Please don't redistribute, modify or sell it** without permission. To share it, send people this
+  page or the download link above.
+- The texts, translations and notes you create with it are yours.
+- Full terms: [LICENSE](LICENSE). The app includes components by others, used under their own licences:
+  see [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt) (also in the app: Help → License and Credits;
+  Mac: in the app menu).
+
 ## Problems?
 
-Send a screenshot of the message to the person who shared the app with you.
+Send a screenshot of the message to the person who shared the app with you. For anything else, including
+permission requests, open an [issue](https://github.com/xxbroger/classical-japanese-workbench-releases/issues).
