@@ -21,6 +21,7 @@ Always use these two links. The *Releases* list on this site also shows test bui
 ### Guides (Mac, PDF)
 
 - **[Quick Start](https://github.com/xxbroger/classical-japanese-workbench-releases/blob/main/guides/Mac-Quick-Start.pdf)**: from download to your first translation in about 15 minutes (3 pages).
+- **[Getting Started Guide](https://github.com/xxbroger/classical-japanese-workbench-releases/blob/main/guides/Mac-Getting-Started-Guide.pdf)**: every feature step by step, with pictures, and what to do if something goes wrong (22 pages).
 
 ### Installing on Windows
 
