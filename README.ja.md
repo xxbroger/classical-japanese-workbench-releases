@@ -18,6 +18,7 @@
 ### ガイド（Mac 版・PDF・英語）
 
 - **[Quick Start](https://github.com/xxbroger/classical-japanese-workbench-releases/blob/main/guides/Mac-Quick-Start.pdf)**：ダウンロードから最初の翻訳まで、約 15 分で始められます（3 ページ）。
+- **[Getting Started Guide](https://github.com/xxbroger/classical-japanese-workbench-releases/blob/main/guides/Mac-Getting-Started-Guide.pdf)**：すべての機能を図入りで順を追って説明し、困ったときの対処法も載せています（22 ページ）。
 
 ### Windows へのインストール
 
