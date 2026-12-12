@@ -15,6 +15,10 @@
 
 ダウンロードは最初の一度だけで済みます。その後はアプリが自動で新しいバージョンを確認し、更新する前に確認を求めます。ダウンロードには必ず上の 2 つのリンクを使ってください。このサイトの *Releases* 一覧にはテスト版（*Pre-release* と表示）も並び、お使いのパソコン用の最新版がいちばん上にあるとは限りません。
 
+### ガイド（Mac 版・PDF・英語）
+
+- **[Quick Start](https://github.com/xxbroger/classical-japanese-workbench-releases/blob/main/guides/Mac-Quick-Start.pdf)**：ダウンロードから最初の翻訳まで、約 15 分で始められます（3 ページ）。
+
 ### Windows へのインストール
 
 1. ダウンロードした `Classical-Japanese-Workbench-windows-setup.exe` をダブルクリックします。
