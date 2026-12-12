@@ -18,6 +18,10 @@ Available for **Windows** (10 and 11, 64-bit) and **Mac** (Apple Silicon, macOS 
 You only download once. After that, the app checks for new versions by itself and asks before updating.
 Always use these two links. The *Releases* list on this site also shows test builds (marked *Pre-release*), and the newest one for your computer isn't always at the top.
 
+### Guides (Mac, PDF)
+
+- **[Quick Start](https://github.com/xxbroger/classical-japanese-workbench-releases/blob/main/guides/Mac-Quick-Start.pdf)**: from download to your first translation in about 15 minutes (3 pages).
+
 ### Installing on Windows
 
 1. Double-click the downloaded `Classical-Japanese-Workbench-windows-setup.exe`.
