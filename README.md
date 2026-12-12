@@ -1,5 +1,7 @@
 # Classical Japanese Workbench
 
+**English** | [日本語](README.ja.md)
+
 A desktop app for reading, transcribing, annotating and translating premodern Japanese and kanbun texts.
 It is free, runs on your own computer, and keeps your work in files you control. It works without an
 internet connection, except for the optional AI features.
