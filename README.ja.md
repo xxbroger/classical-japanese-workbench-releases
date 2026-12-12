@@ -24,7 +24,14 @@
 ### Mac へのインストール
 
 1. `.dmg` を開き、**Classical Japanese Workbench** を **アプリケーション** フォルダにドラッグします。
-2. 初回は、App Store 以外から入手したアプリのため macOS が開くのを拒否することがあります。その場合は**システム設定 → プライバシーとセキュリティ** を開き、下にスクロールして、Classical Japanese Workbenchについてのメッセージの横にある **このまま開く** をクリックしてください。
+2. App Store 以外から入手したアプリのため、初回は macOS がブロックします。許可するには **ターミナル**（アプリケーション → ユーティリティ → ターミナル）を開き、次の 1 行を貼り付けて Return キーを押してください。
+
+   ```
+   xattr -dr com.apple.quarantine "/Applications/Classical Japanese Workbench.app"
+   ```
+
+   これで、アプリと内蔵の OCR 部品から「インターネットからダウンロードした」という印が外れます。（代わりにシステム設定 → プライバシーとセキュリティ →「このまま開く」を使うと、アプリは開いても OCR が使えないことがあります。）
+3. アプリケーションフォルダからアプリを開きます。
 
 ## 主な機能
 
@@ -101,6 +108,24 @@ Mac では Ctrl の代わりに ⌘、Alt の代わりに ⌥ を使います。
 - インストールの前に確認を求めます：**Update and Restart**（更新して再起動）、**Later**（後で）、**Skip This Version**（このバージョンをスキップ）。
 - すべての更新にはデジタル署名が付いており、署名と一致しないダウンロードはアプリが拒否します。
 
+## 引用のしかた
+
+研究に役立った場合は、たとえば次のように引用してください。
+
+> Classical Japanese Workbench (version X.Y.Z) [Computer software]. 2026.
+> https://github.com/xxbroger/classical-japanese-workbench-releases
+
+バージョンは Help → About（Mac ではアプリケーションメニュー内）で確認できます。
+
+## ライセンスとクレジット
+
+© 2026 the author of Classical Japanese Workbench. All rights reserved.
+
+- **無料でダウンロード・利用できます**。台数の制限はなく、研究・教育・出版に使えます。
+- **許可なく再配布・改変・販売しないでください**。ほかの人に紹介するときは、このページか上のダウンロードリンクを伝えてください。
+- アプリで作成した翻刻・翻訳・注などはあなたのものです。
+- 正式な条件は [LICENSE](LICENSE)（英語）をご覧ください。アプリにはほかの方々が作った部品が含まれており、それぞれのライセンスに従って使用しています。[THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt)（英語。アプリ内では Help → License and Credits、Mac ではアプリケーションメニュー内）をご覧ください。
+
 ## 困ったときは
 
-表示されたメッセージのスクリーンショットを、このアプリを紹介してくれた人に送ってください。
+表示されたメッセージのスクリーンショットを、このアプリを紹介してくれた人に送ってください。そのほかのご連絡（利用許可の依頼など）は [issue](https://github.com/xxbroger/classical-japanese-workbench-releases/issues) からお願いします。
