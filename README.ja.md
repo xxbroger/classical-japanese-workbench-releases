@@ -11,9 +11,9 @@
 | | |
 |---|---|
 | **Windows** | **[インストーラーをダウンロード](https://github.com/xxbroger/classical-japanese-workbench-releases/releases/download/windows-latest/Classical-Japanese-Workbench-windows-setup.exe)**。このリンクからは常に最新の Windows 版が入手できます。 |
-| **Mac** | **[最新の Mac 版リリース](https://github.com/xxbroger/classical-japanese-workbench-releases/releases/latest)** を開き、*Assets* の下にある `.dmg` ファイルをダウンロードしてください。 |
+| **Mac** | **[インストーラーをダウンロード](https://github.com/xxbroger/classical-japanese-workbench-releases/releases/download/mac-latest/Classical-Japanese-Workbench-mac.dmg)**。このリンクからは常に最新の Mac 版が入手できます。 |
 
-ダウンロードは最初の一度だけで済みます。その後はアプリが自動で新しいバージョンを確認し、更新する前に確認を求めます。*Pre-release* や *test build* と表示されたリリースはテスト用なので、通常は必要ありません。
+ダウンロードは最初の一度だけで済みます。その後はアプリが自動で新しいバージョンを確認し、更新する前に確認を求めます。ダウンロードには必ず上の 2 つのリンクを使ってください。このサイトの *Releases* 一覧にはテスト版（*Pre-release* と表示）も並び、お使いのパソコン用の最新版がいちばん上にあるとは限りません。
 
 ### Windows へのインストール
 
@@ -61,7 +61,7 @@
 - **PDF からの本文抽出**：スキャンまたはデジタルの PDF のページを原文として書き起こします。
 - **AI Draft**：表示中の文の書き下しや英訳の下書きを作ります。
 - **AI エージェント** パネル：テキストについて質問したり、修正を依頼したりできます。提案された修正はすべて修正前・修正後を見比べてから採用でき、1 回の実行で行われた修正はまとめて 1 クリックで取り消せます。
-- Windows 版では、Claude Code・Codex・Antigravity のコマンドラインツールがインストールされていれば、それらも利用できます。
+- **Claude Code** や **Antigravity** のコマンドラインツールをインストールしてサインイン済みなら、API キーの代わりにそれらを使えます（Windows 版では **Codex** も使えます）。
 
 ### 書き出しとバックアップ
 - **Word（.docx）**（注は脚注として出力）と **Markdown（.md）**。
