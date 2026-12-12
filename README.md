@@ -1,2 +1,128 @@
-# classical-japanese-workbench-releases
-Downloads and automatic updates for Classical Japanese Workbench
+# Classical Japanese Workbench
+
+A desktop app for reading, transcribing, annotating and translating premodern Japanese and kanbun texts.
+It is free, runs on your own computer, and keeps your work in files you control. It works without an
+internet connection, except for the optional AI features.
+
+Available for **Windows** (10 and 11, 64-bit) and **Mac** (Apple Silicon, macOS 13 or later).
+
+## Download
+
+| | |
+|---|---|
+| **Windows** | **[Download the installer](https://github.com/xxbroger/classical-japanese-workbench-releases/releases/download/windows-latest/Classical-Japanese-Workbench-windows-setup.exe)**. This link always gives the newest Windows version. |
+| **Mac** | Open the **[latest Mac release](https://github.com/xxbroger/classical-japanese-workbench-releases/releases/latest)** and download the `.dmg` file under *Assets*. |
+
+You only download once. After that, the app checks for new versions by itself and asks before updating.
+Releases marked *Pre-release* or *test build* are for testing; you don't need them.
+
+### Installing on Windows
+
+1. Double-click the downloaded `Classical-Japanese-Workbench-windows-setup.exe`.
+2. Windows will probably say **"Windows protected your PC"**. Click **More info**, then **Run anyway**.
+   This warning appears for any program without a paid commercial certificate; it doesn't mean anything
+   was found wrong with the file.
+3. The app installs in a few seconds, for your user account only (no administrator password needed), and
+   appears in the Start menu and on the desktop.
+
+### Installing on a Mac
+
+1. Open the `.dmg` and drag **Classical Japanese Workbench** into **Applications**.
+2. The first time, macOS may refuse to open it because it doesn't come from the App Store. Open
+   **System Settings → Privacy & Security**, scroll down, and click **Open Anyway** next to the message
+   about Classical Japanese Workbench.
+
+## What it does
+
+### Reading and editing
+- **Vertical (縦書き) or horizontal (横書き)** display, with adjustable text sizes.
+- **Three layers per text: 原文 → 書き下し (optional) → English translation.** Texts are split into
+  sentences automatically at 。, and each sentence's layers stay aligned.
+- **Sentence Editor**: work on one sentence at a time across all layers, with Prev / Next buttons. It can
+  open in its own window or be docked at the bottom or left.
+- **Furigana**: type `漢字（よみ）`. To mark where the reading starts, use `｜base（よみ）`.
+  Furigana can be shown always, on hover, or not at all.
+- Alternative kun readings `[[訓1|訓2]]`, textual variants `{{本文|校異}}`, warichu (割注) and kunten
+  (返り点, 送り仮名, with a 白文 view).
+- **Highlights** in four colours, scholarly **Notes** (exported as footnotes) and private **Comments**.
+
+### Library
+- Organise your work as **Libraries → Folders → Texts → Attachments**, with drag and drop and right-click
+  menus.
+- **Library folder (optional)**: keep the whole library as ordinary Markdown files in a folder you choose,
+  for example inside Dropbox, OneDrive or iCloud. The Windows and Mac versions use the same folder format,
+  so the same library folder opens in both.
+
+### Attachments: scans, PDFs and images
+- Attach PDFs and images (scans of manuscripts or printed editions) to each text.
+- Read them beside your transcription: zoom, rotate, right-to-left (右開き) or left-to-right page turning,
+  and two-page spreads.
+- **Crop OCR**: drag a box around a character or a short line in a scan to have it read offline. The
+  NDL古典籍OCR-Lite model is built in. The Mac version also offers full-page OCR and the SakanaAI/Metom
+  single-character model.
+
+### Dictionaries
+- Use your own **MDict dictionaries** (`.mdx` / `.mdd`). Dictionaries are not included: add the folders
+  where you keep them in Settings.
+- Select a word and press **Ctrl+D** (Mac: **⌘D**) for a quick lookup, or open the full dictionary panel.
+  Historical and variant kanji and kana are normalised when looking up.
+
+### AI (optional)
+- Works with **Google Gemini, Anthropic Claude, OpenAI, OpenRouter, DeepSeek, xAI Grok** and local
+  OpenAI-compatible models such as **Ollama**. You use your own API key, which is stored securely on your
+  computer (Windows: encrypted by Windows; Mac: Keychain).
+- **Extract text from PDFs**: transcribe scanned or digital pages into 原文.
+- **AI Draft**: draft 書き下し or English for the current sentence.
+- **AI Agent** panel: ask questions about the text or request edits. Every proposed edit is shown as a
+  before/after for you to accept, and all edits from one run can be undone with one click.
+- The Windows version can also use the Claude Code, Codex or Antigravity command-line tools if you have
+  them installed.
+
+### Export and backup
+- **Word (.docx)** with notes as footnotes, and **Markdown (.md)**.
+- **Full backup (.json)**, which can be restored or merged into another library.
+
+## Basic use
+
+1. **New text**: File → New Text… (Ctrl+N). Paste or type the 原文.
+2. **Attach a scan**: File → Attach / Manage Attachments… (Ctrl+Alt+O), then show it with Ctrl+4.
+3. **Work through the sentences** in the Sentence Editor, adding 書き下し and English.
+4. **Look up words** with Ctrl+D; add dictionaries first in Settings (Ctrl+,).
+5. **Export** to Word with Ctrl+Shift+E, and **save a full backup** now and then with Ctrl+S.
+
+On a Mac, use ⌘ for Ctrl and ⌥ for Alt.
+
+### Useful shortcuts
+
+| Windows | Mac | |
+|---|---|---|
+| Ctrl+1 / Ctrl+2 | ⌘1 / ⌘2 | Show 原文 / 書き下し |
+| Ctrl+3 | ⌘3 | English translation pane |
+| Ctrl+4 | ⌘4 | Attachments viewer |
+| Ctrl+D | ⌘D | Quick dictionary lookup of the selection |
+| Ctrl+Alt+D | ⌥⌘D | Dictionary panel |
+| Ctrl+Alt+A | ⌥⌘A | AI Agent panel |
+| Ctrl+Shift+P | ⇧⌘P | Extract text from a PDF with AI |
+| Ctrl+Alt+↑ / ↓ | ⌥⌘↑ / ↓ | Previous / next sentence in the Sentence Editor |
+| Ctrl+= / Ctrl+- / Ctrl+0 | ⌘= / ⌘- / ⌘0 | Bigger / smaller / reset text size |
+| Ctrl+, | ⌘, | Settings |
+
+## Your data
+
+- Your texts and settings stay on your computer:
+  - Windows: `%APPDATA%\Classical Japanese Workbench` (File → Show Data Folder in Explorer)
+  - Mac: `~/Library/Application Support/ClassicalJapaneseWorkbench`
+- Updating or uninstalling the app never deletes them.
+- Nothing is sent anywhere unless you use the AI features. Then only the text you send goes to the AI
+  provider you chose.
+
+## Updates
+
+- The app checks for updates when it starts, and from **Help → Check for Updates…** (Mac: in the app
+  menu).
+- It asks before installing: **Update and Restart**, **Later** or **Skip This Version**.
+- Every update is digitally signed, and the app refuses any download that doesn't match the signature.
+
+## Problems?
+
+Send a screenshot of the message to the person who shared the app with you.
