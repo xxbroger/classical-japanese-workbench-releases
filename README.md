@@ -13,10 +13,10 @@ Available for **Windows** (10 and 11, 64-bit) and **Mac** (Apple Silicon, macOS 
 | | |
 |---|---|
 | **Windows** | **[Download the installer](https://github.com/xxbroger/classical-japanese-workbench-releases/releases/download/windows-latest/Classical-Japanese-Workbench-windows-setup.exe)**. This link always gives the newest Windows version. |
-| **Mac** | Open the **[latest Mac release](https://github.com/xxbroger/classical-japanese-workbench-releases/releases/latest)** and download the `.dmg` file under *Assets*. |
+| **Mac** | **[Download the installer](https://github.com/xxbroger/classical-japanese-workbench-releases/releases/download/mac-latest/Classical-Japanese-Workbench-mac.dmg)**. This link always gives the newest Mac version. |
 
 You only download once. After that, the app checks for new versions by itself and asks before updating.
-Releases marked *Pre-release* or *test build* are for testing; you don't need them.
+Always use these two links. The *Releases* list on this site also shows test builds (marked *Pre-release*), and the newest one for your computer isn't always at the top.
 
 ### Installing on Windows
 
@@ -85,8 +85,8 @@ Releases marked *Pre-release* or *test build* are for testing; you don't need th
 - **AI Draft**: draft 書き下し or English for the current sentence.
 - **AI Agent** panel: ask questions about the text or request edits. Every proposed edit is shown as a
   before/after for you to accept, and all edits from one run can be undone with one click.
-- The Windows version can also use the Claude Code, Codex or Antigravity command-line tools if you have
-  them installed.
+- If you have the **Claude Code** or **Antigravity** command-line tools installed and signed in, the app can
+  use them instead of an API key (Windows can also use **Codex**).
 
 ### Export and backup
 - **Word (.docx)** with notes as footnotes, and **Markdown (.md)**.
