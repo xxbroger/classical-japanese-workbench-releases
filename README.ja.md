@@ -124,13 +124,13 @@ Mac では Ctrl の代わりに ⌘、Alt の代わりに ⌥ を使います。
 
 ## ライセンスとクレジット
 
-© 2026 the author of Classical Japanese Workbench. All rights reserved.
+© 2026 the author of Classical Japanese Workbench. [MIT ライセンス](LICENSE)のオープンソースソフトウェアです。
 
-- **無料でダウンロード・利用できます**。台数の制限はなく、研究・教育・出版に使えます。
-- **許可なく再配布・改変・販売しないでください**。ほかの人に紹介するときは、このページか上のダウンロードリンクを伝えてください。
+- 著作権表示とライセンス文を残すかぎり、**だれでも自由に利用・複製・改変・再配布できます**。研究・教育・出版を含め、用途の制限はありません。
+- ソースコードは公開されています：[Mac 版](https://github.com/xxbroger/classical-japanese-workbench) ・ [Windows 版と共通の画面部分](https://github.com/xxbroger/classical-japanese-workbench-web)
 - アプリで作成した翻刻・翻訳・注などはあなたのものです。
-- 正式な条件は [LICENSE](LICENSE)（英語）をご覧ください。アプリにはほかの方々が作った部品が含まれており、それぞれのライセンスに従って使用しています。[THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt)（英語。アプリ内では Help → License and Credits、Mac ではアプリケーションメニュー内）をご覧ください。
+- アプリにはほかの方々が作った部品が含まれており、それぞれのライセンスに従って使用しています。また、サンプルテキストの翻刻・訓読・翻訳は CC BY-SA 4.0 です。[THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt)（英語。アプリ内では Help → License and Credits、Mac ではアプリケーションメニュー内）をご覧ください。
 
 ## 困ったときは
 
-表示されたメッセージのスクリーンショットを、このアプリを紹介してくれた人に送ってください。そのほかのご連絡（利用許可の依頼など）は [issue](https://github.com/xxbroger/classical-japanese-workbench-releases/issues) からお願いします。
+表示されたメッセージのスクリーンショットを、このアプリを紹介してくれた人に送ってください。そのほかのご連絡は [issue](https://github.com/xxbroger/classical-japanese-workbench-releases/issues) からお願いします。

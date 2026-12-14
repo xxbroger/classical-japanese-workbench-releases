@@ -149,17 +149,17 @@ You'll find the version in Help → About (Mac: in the app menu).
 
 ## Licence and credits
 
-© 2026 the author of Classical Japanese Workbench. All rights reserved.
+© 2026 the author of Classical Japanese Workbench. Open source under the [MIT License](LICENSE).
 
-- **Free to download and use**, on as many computers as you like, for research, teaching and publication.
-- **Please don't redistribute, modify or sell it** without permission. To share it, send people this
-  page or the download link above.
+- **Free to use, copy, change and share**, for any purpose, including research, teaching and publication,
+  as long as the copyright notice and licence are kept.
+- The source code is public: [Mac app](https://github.com/xxbroger/classical-japanese-workbench) ·
+  [Windows app and shared interface](https://github.com/xxbroger/classical-japanese-workbench-web).
 - The texts, translations and notes you create with it are yours.
-- Full terms: [LICENSE](LICENSE). The app includes components by others, used under their own licences:
-  see [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt) (also in the app: Help → License and Credits;
-  Mac: in the app menu).
+- The app includes components by others, used under their own licences, and its sample texts'
+  transcriptions and translations are under CC BY-SA 4.0: see [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt)
+  (also in the app: Help → License and Credits; Mac: in the app menu).
 
 ## Problems?
 
-Send a screenshot of the message to the person who shared the app with you. For anything else, including
-permission requests, open an [issue](https://github.com/xxbroger/classical-japanese-workbench-releases/issues).
+Send a screenshot of the message to the person who shared the app with you. For anything else, open an [issue](https://github.com/xxbroger/classical-japanese-workbench-releases/issues).
