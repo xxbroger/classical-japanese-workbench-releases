@@ -13,7 +13,7 @@ Available for **Windows** (10 and 11, 64-bit) and **Mac** (Apple Silicon, macOS 
 | | |
 |---|---|
 | **Windows** | **[Download the installer](https://github.com/xxbroger/classical-japanese-workbench-releases/releases/download/windows-latest/Classical-Japanese-Workbench-windows-setup.exe)**. This link always gives the newest Windows version. |
-| **Mac** | **[Download the installer](https://github.com/xxbroger/classical-japanese-workbench-releases/releases/download/mac-latest/Classical-Japanese-Workbench-mac.dmg)**. This link always gives the newest Mac version. |
+| **Mac** | **[Download the installer](https://github.com/xxbroger/classical-japanese-workbench-releases/releases/download/mac-latest/Classical-Japanese-Workbench-mac.dmg)**. If the app offers an update when you first open it, accept it: that gives you the newest version. |
 
 > **Already using the Windows app, version 1.1.5 or older?** Please install the new version once by hand:
 > *Update and Restart* closes those versions without updating them. See
@@ -62,13 +62,11 @@ From 1.1.6 on, updates install by themselves when you click *Update and Restart*
    This removes the "downloaded from the internet" flag from the app and its OCR components. (Using
    System Settings → Privacy & Security → Open Anyway instead may open the app but leave the OCR tools
    blocked.)
-3. Open the app from Applications.
+3. Open the app from Applications. If it offers a newer version, click **Update and Restart**.
 
 ## What it does
 
-### New in Windows 1.1.6
-
-The Mac download (1.2.0) doesn't have these yet.
+### New in Windows 1.1.6 and Mac 1.2.5
 
 - **Memos**: private pages of notes under a text, with headings, lists and links. They open beside the text, and are
   left out of exports unless you include them. To write one, click **+ Add → New Memo** above the text.
@@ -80,8 +78,8 @@ The Mac download (1.2.0) doesn't have these yet.
   same word.
 
 > **Sharing a library folder?** Versions without memos delete them from a text when they save it. That means Windows
-> versions before 1.1.6 and Mac 1.2.0 or older. If anyone keeps memos in a shared library, don't edit it with those
-> versions.
+> versions before 1.1.6 and Mac 1.2.0 or older. If anyone keeps memos in a shared library, everyone who edits it should
+> update first.
 
 ### Reading and editing
 - **Vertical (縦書き) or horizontal (横書き)** display, with adjustable text sizes.
