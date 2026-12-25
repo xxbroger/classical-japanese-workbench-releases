@@ -11,7 +11,7 @@
 | | |
 |---|---|
 | **Windows** | **[インストーラーをダウンロード](https://github.com/xxbroger/classical-japanese-workbench-releases/releases/download/windows-latest/Classical-Japanese-Workbench-windows-setup.exe)**。このリンクからは常に最新の Windows 版が入手できます。 |
-| **Mac** | **[インストーラーをダウンロード](https://github.com/xxbroger/classical-japanese-workbench-releases/releases/download/mac-latest/Classical-Japanese-Workbench-mac.dmg)**。このリンクからは常に最新の Mac 版が入手できます。 |
+| **Mac** | **[インストーラーをダウンロード](https://github.com/xxbroger/classical-japanese-workbench-releases/releases/download/mac-latest/Classical-Japanese-Workbench-mac.dmg)**。初めて開いたときに更新の案内が表示されたら、更新してください。最新版になります。 |
 
 > **Windows 版 1.1.5 以前をお使いの方へ**：新しいバージョンを一度だけ手動でインストールしてください。1.1.5 以前では、*Update and Restart* を押すとアプリが閉じるだけで、更新されません。手順は「[以前の Windows 版からの更新](#以前の-windows-版からの更新)」をご覧ください。
 
@@ -48,13 +48,11 @@
    ```
 
    これで、アプリと内蔵の OCR 部品から「インターネットからダウンロードした」という印が外れます。（代わりにシステム設定 → プライバシーとセキュリティ →「このまま開く」を使うと、アプリは開いても OCR が使えないことがあります。）
-3. アプリケーションフォルダからアプリを開きます。
+3. アプリケーションフォルダからアプリを開きます。新しいバージョンの案内が表示されたら、**Update and Restart** をクリックしてください。
 
 ## 主な機能
 
-### Windows 版 1.1.6 の新機能
-
-現在ダウンロードできる Mac 版（1.2.0）には、まだ含まれていません。
+### Windows 版 1.1.6・Mac 版 1.2.5 の新機能
 
 - **メモ（Memos）**：テキストごとに作れる自分用のノートです。見出し、箇条書き、リンクが使え、本文の横に並べて開けます。書き出しには、含めるように指定しないかぎり入りません。本文の上の **+ Add → New Memo** で作成します。
 - **右サイドバーを一つに統合**：辞書（Dictionary）、AI、注（Notes）をタブで切り替えます。
@@ -62,7 +60,7 @@
 - **外部の AI を使った抽出と取り込み**（File → Extract and Import with External AI…）：PDF とアプリが用意する指示文を Claude、ChatGPT、Gemini などの AI に渡し、できあがったファイルを取り込みます。取り込む前に内容を確認できます。API キーは不要です。
 - ふりがな付きの語に続く訓点（返り点・送り仮名）、割注の中のハイライトと注、同じ語への複数の注に対応しました。
 
-> **ライブラリフォルダを共有している方へ**：メモに対応していないバージョン（1.1.6 より前の Windows 版と、1.2.0 以前の Mac 版）でテキストを保存すると、そのテキストのメモが消えます。共有ライブラリにメモがある場合は、これらのバージョンで編集しないでください。
+> **ライブラリフォルダを共有している方へ**：メモに対応していないバージョン（1.1.6 より前の Windows 版と、1.2.0 以前の Mac 版）でテキストを保存すると、そのテキストのメモが消えます。共有ライブラリにメモがある場合は、編集する全員が先にアプリを更新してください。
 
 ### 読解と編集
 - **縦書き・横書き** 表示。文字の大きさも調整できます。
