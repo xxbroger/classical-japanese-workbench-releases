@@ -15,7 +15,11 @@ Available for **Windows** (10 and 11, 64-bit) and **Mac** (Apple Silicon, macOS 
 | **Windows** | **[Download the installer](https://github.com/xxbroger/classical-japanese-workbench-releases/releases/download/windows-latest/Classical-Japanese-Workbench-windows-setup.exe)**. This link always gives the newest Windows version. |
 | **Mac** | **[Download the installer](https://github.com/xxbroger/classical-japanese-workbench-releases/releases/download/mac-latest/Classical-Japanese-Workbench-mac.dmg)**. This link always gives the newest Mac version. |
 
-You only download once. After that, the app checks for new versions by itself and asks before updating.
+> **Already using the Windows app, version 1.1.5 or older?** Please install the new version once by hand:
+> *Update and Restart* closes those versions without updating them. See
+> [Updating an older Windows version](#updating-an-older-windows-version).
+
+Otherwise, you only download once. After that, the app checks for new versions by itself and asks before updating.
 Always use these two links. The *Releases* list on this site also shows test builds (marked *Pre-release*), and the newest one for your computer isn't always at the top.
 
 ### Guides (Mac, PDF)
@@ -31,6 +35,19 @@ Always use these two links. The *Releases* list on this site also shows test bui
    was found wrong with the file.
 3. The app installs in a few seconds, for your user account only (no administrator password needed), and
    appears in the Start menu and on the desktop.
+
+### Updating an older Windows version
+
+This is needed once, for Windows versions before 1.1.6. You can see your version in Help → About. **Your work is
+kept**: the installer replaces only the program, not your texts, notes, attachments or settings.
+
+1. As a precaution, choose **File → Save Full Backup (.json)…** in the old version. (It covers texts and notes, not
+   attachment files.)
+2. Close the app. There is no need to uninstall it.
+3. [Download the installer](https://github.com/xxbroger/classical-japanese-workbench-releases/releases/download/windows-latest/Classical-Japanese-Workbench-windows-setup.exe)
+   and run it as described above.
+
+From 1.1.6 on, updates install by themselves when you click *Update and Restart*.
 
 ### Installing on a Mac
 
@@ -48,6 +65,23 @@ Always use these two links. The *Releases* list on this site also shows test bui
 3. Open the app from Applications.
 
 ## What it does
+
+### New in Windows 1.1.6
+
+The Mac download (1.2.0) doesn't have these yet.
+
+- **Memos**: private pages of notes under a text, with headings, lists and links. They open beside the text, and are
+  left out of exports unless you include them. To write one, click **+ Add → New Memo** above the text.
+- **One right sidebar** with Dictionary, AI and Notes tabs.
+- **Dictionary order**: drag your dictionaries into the order you want.
+- **Extract and Import with External AI** (File menu): give a PDF and the app's instructions to Claude, ChatGPT,
+  Gemini or another AI, then import the file it makes. You can check everything first. No API key is needed.
+- Kunten (返り点, 送り仮名) next to words with furigana, highlights and notes inside 割注, and several notes on the
+  same word.
+
+> **Sharing a library folder?** Versions without memos delete them from a text when they save it. That means Windows
+> versions before 1.1.6 and Mac 1.2.0 or older. If anyone keeps memos in a shared library, don't edit it with those
+> versions.
 
 ### Reading and editing
 - **Vertical (縦書き) or horizontal (横書き)** display, with adjustable text sizes.
@@ -136,6 +170,7 @@ On a Mac, use ⌘ for Ctrl and ⌥ for Alt.
 - The app checks for updates when it starts, and from **Help → Check for Updates…** (Mac: in the app
   menu).
 - It asks before installing: **Update and Restart**, **Later** or **Skip This Version**.
+- Windows versions before 1.1.6 have to be [updated by hand once](#updating-an-older-windows-version).
 - Every update is digitally signed, and the app refuses any download that doesn't match the signature.
 
 ## How to cite
